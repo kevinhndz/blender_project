@@ -1,0 +1,8 @@
+*.blend1
+*.blend2
+__pycache__/
+*.pyc
+*.log
+ob.py
+
+*.py
