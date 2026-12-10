@@ -1,92 +1,115 @@
 # Mi cuarto en Blender
 
-Este es mi proyecto final de IS-314, Fundamentos de Informática Gráfica. La idea es
-crear un pequeño diorama en Blender basado en mi propio cuarto, especialmente en
-el espacio donde tengo la computadora y mis cosas de uso diario.
+Este es mi proyecto final para la clase **IS-314: Fundamentos de Informática Gráfica**. Estoy recreando en Blender el rincón de mi cuarto donde estudio y uso la computadora. Elegí ese espacio porque es parte de mi rutina y tiene objetos que uso de verdad; quería modelar algo propio, no inventar una habitación sin relación conmigo.
 
-Elegí este lugar porque es parte de mi vida cotidiana y quería representar algo
-personal. Mi referencia principal es una foto que tomé de mi cuarto. También tengo
-un boceto de esa misma vista para guiar la distribución de los objetos y los colores.
+Me guié por una fotografía de mi cuarto y por un boceto de la composición. Tomé de esas referencias la mesa de madera oscura, las paredes grises, la cortina estampada, la silla clara y la distribución de los objetos. El cuadro de Tony Stark con la frase “Proof That Tony Stark Has a Heart” también forma parte del ambiente.
 
-## La idea de la escena
+## Qué contiene la escena
 
-El centro de la composición será la mesa de madera con cajones. Encima estarán la
-computadora portátil, el monitor y los accesorios, colocados de forma parecida a la
-foto. La silla irá al frente; la pizarra, a la izquierda; y el cuadro de Tony Stark,
-en la pared, junto a la cortina.
+En el proyecto trabajé **16 objetos individuales** y después los reuní en una escena completa. Estos son:
 
-Quiero conservar los colores que identifican este espacio: la madera oscura del
-mueble, las paredes grises, la silla beige y los tonos azules, turquesas y crema de
-la cortina. Las paredes, el piso y una base completarán el diorama.
+1. Manzana.
+2. Libro con portada de *Fantastic Four*.
+3. Silla.
+4. Mesa de madera con cajones.
+5. Taza.
+6. Audífonos.
+7. Frasco de gel.
+8. Peine.
+9. Pizarra.
+10. Marcador.
+11. Teclado.
+12. Mouse.
+13. Laptop.
+14. Monitor.
+15. Apple Watch.
+16. Cuadro de Tony Stark.
 
-Los objetos que tengo previstos son:
+Además, la escena incluye elementos para representar el cuarto y ubicar los objetos juntos, como las paredes, el piso, la cortina, la base del diorama y la iluminación. La carpeta `objetos/` conserva cada modelo por separado, mientras que `proyecto_final/cuarto_completo.blend` contiene la composición reunida.
 
-1. Computadora.
-2. Monitor.
-3. Teclado 
-4. Mouse.
-5. Audífonos.
-6. Apple Watch.
-7. Taza.
-8. Marcador.
-9. Cuadro de Tony Stark: “Proof That Tony Stark Has a Heart”.
-10. Pizarra.
-11. Mesa de madera con cajones.
-12. Silla.
-13. Frasco de gel.
-14. Peine.
-15. Manzana.
-16. Libro con portada de cómic.
-
-Así tengo previstos dieciséis objetos diferentes, además de los elementos que
-formarán el escenario. Los iré preparando por separado antes de reunirlos.
-
-## Cómo organizo el proyecto
+## Estructura del repositorio
 
 ```text
 blender_project/
 ├── README.md
 ├── .gitignore
-├── objetos/                         Modelos individuales y editables en Blender
+├── objetos/                         Los 16 modelos individuales en archivos .blend
 │   ├── 01_manzana.blend
-│   └── 02_libro.blend
-├── referencias/                     Foto, boceto y presentación de la asignación
-│   ├── cuarto.jpeg
-│   ├── imagen1.jpeg
+│   ├── 02_libro.blend
+│   ├── 03_silla.blend
+│   ├── 04_mesa.blend
+│   ├── 05_taza.blend
+│   ├── 06_audifonos.blend
+│   ├── 07_gel.blend
+│   ├── 08_peine.blend
+│   ├── 09_pizarra.blend
+│   ├── 10_marcador.blend
+│   ├── 11_teclado.blend
+│   ├── 12_mouse.blend
+│   ├── 13_laptop.blend
+│   ├── 14_monitor.blend
+│   ├── 15_apple_watch.blend
+│   └── 16_cuadro_tony_stark.blend
+├── referencias/                     Material que usé para planear la escena
+│   ├── cuarto.jpeg                  Fotografía de mi cuarto
+│   ├── imagen1.jpeg                 Boceto de la composición
 │   └── Proyecto_Final_Blender_IS314.pptx
-├── respaldos/                       Versiones guardadas de cada modelo
+├── respaldos/                       Versiones anteriores de los archivos .blend
 │   ├── 01_manzana/
-│   │   └── v001.blend
-│   └── 02_libro/
-│       ├── v001.blend
-│       └── v002.blend
-├── vistas/                          Imágenes PNG para revisar los modelos
+│   ├── 02_libro/
+│   ├── ...                          Una carpeta de respaldo por objeto
+│   └── proyecto_final/              Versiones anteriores de la escena completa
+├── vistas/                          PNG para revisar cada objeto individual
 │   ├── 01_manzana_v002.png
 │   ├── 02_libro_v001.png
-│   └── 02_libro_comic_book.png
-└── proyecto_final/                  Carpeta prevista para reunir la escena al final
+│   ├── ...                          Vistas del resto de los modelos
+│   └── 16_cuadro_tony_stark.png
+└── proyecto_final/                  Escena reunida y archivos de entrega
+    ├── cuarto_completo.blend
+    ├── render_cuarto.png
+    ├── Informe_Proyecto_Final_Blender_IS314.pdf
+    ├── renders/
+    │   ├── 01_frontal.png
+    │   ├── 02_superior.png
+    │   └── 03_lateral_derecho.png
+    └── video/
+        └── recorrido_cuarto.mp4
 ```
 
-En **objetos** guardo un archivo `.blend` por cada modelo. Esto permite abrirlo por
-separado, identificar sus piezas y revisar cómo está construido, sus materiales y
-sus modificadores.
+## Para qué sirve cada carpeta
 
-En **referencias** guardo la foto real de mi cuarto (`cuarto.jpeg`), el boceto de la
-composición (`imagen1.jpeg`).
+- **`objetos/`**: guardo cada modelo como un archivo `.blend` independiente. Así puedo abrirlo sin cargar toda la habitación y revisar sus piezas y materiales.
+- **`referencias/`**: están la foto real, el boceto y la presentación con las indicaciones del proyecto.
+- **`respaldos/`**: conservo versiones anteriores mientras hago cambios. Me sirven para comparar el avance o recuperar un modelo si una modificación no queda bien. El historial de Git también deja registro de los avances que subo.
+- **`vistas/`**: reúno imágenes PNG de los modelos individuales para ver rápidamente cómo quedó cada uno.
+- **`proyecto_final/`**: contiene la habitación completa y los archivos preparados para presentar el resultado.
 
-En **respaldos** conservo versiones de los modelos. Es importante tenerlas para
-recuperar una versión anterior si un cambio no funciona o si necesito comparar el
-avance. Los nombres `v001`, `v002` y los siguientes permiten distinguirlas. El
-historial de Git también registra los cambios que voy guardando en commits.
+## Entregables finales
 
-En **vistas** guardo los renders en formato PNG. Me ayudan a revisar la forma, los
-colores y la apariencia de cada objeto sin tener que abrir Blender. Son vistas de
-avance; todavía no son los renders de la escena completa.
+- **`cuarto_completo.blend`**: archivo editable de la escena completa.
+- **`renders/`**: tres imágenes PNG de la habitación desde ángulos diferentes: frontal, superior y lateral derecho.
+- **`render_cuarto.png`**: vista renderizada de la composición completa.
+- **`recorrido_cuarto.mp4`**: video de 50 segundos, con vistas generales al comienzo y acercamientos a los objetos de la mesa al final. El recorrido se armó con paneos y acercamientos sobre los renders existentes.
+- **`Informe_Proyecto_Final_Blender_IS314.pdf`**: informe con portada, introducción, conceptos, explicación del proyecto, imágenes del proceso y conclusión.
 
-Al final reuniré todos los objetos en **proyecto_final**, donde guardaré el archivo
-`.blend` de la habitación completa y los entregables finales: las tres vistas, el
-video y el informe PDF. Por ahora esa carpeta está reservada localmente y todavía
-no contiene archivos; Git la mostrará cuando agregue su contenido.
+Los renders y el video sirven para mostrar la escena; el archivo `.blend` es el que permite abrirla y editarla en Blender. Preparé el proyecto con Blender 5.2.3 LTS.
 
+## Cómo descargar y abrir el proyecto
 
+Se pueden obtener todos los archivos desde el repositorio siguiendo estos pasos:
 
+1. Abrir [el repositorio del proyecto](https://github.com/kevinhndz/blender_project).
+2. Presionar el botón **Code** y elegir **Download ZIP** para descargar el proyecto completo, o clonar el repositorio con Git:
+
+   ```bash
+   git clone https://github.com/kevinhndz/blender_project.git
+   ```
+
+3. Si descargó el ZIP, extraerlo en su computadora.
+4. Abrir la carpeta `proyecto_final` y abrir `cuarto_completo.blend` con Blender. También puede abrir los modelos individuales desde `objetos/`.
+
+Las imágenes, el informe y el video están en `proyecto_final/`; las fotos, el boceto y la presentación de referencia están en `referencias/`. Así puede consultar tanto la escena editable como los materiales del proyecto.
+
+## Avance y control de versiones
+
+Fui guardando los objetos y avances en commits separados para que se pueda seguir el trabajo en GitHub. En los commits recientes primero subí la escena completa, sus renders y los respaldos; después agregué el informe y el video. Así queda claro qué archivos corresponden al modelado de la habitación y cuáles a la presentación final.
